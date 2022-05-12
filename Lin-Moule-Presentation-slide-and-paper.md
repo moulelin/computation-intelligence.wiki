@@ -3,14 +3,13 @@
 Hyperspectral images have significant applications in various domains, since they register numerous semantic and spatial information in the spectral band with spatial variability of spectral signatures. Two critical challenges in identifying pixels of the hyperspectral image are respectively representing the correlated information among the local and global, as well as the abundant parameters of the model. To tackle this chal- lenge, we propose a Multi-Scale U-shape Multi-Layer Perceptron (MUMLP) a model consisting of the designed MSC (Multi-Scale Channel) block and the UMLP (U-shape Multi-Layer Perceptron) structure. MSC transforms the channel dimension and mixes spectral band feature to embed the deep-level representation adequately. UMLP is designed by the encoder-decoder structure with multi-layer perceptron layers, which is capable of com- pressing the large-scale parameters. Extensive experiments are conducted to demonstrate our model can outperform state-of- the-art methods across-the-board on three wide-adopted public datasets, namely Pavia University, Houston 2013 and Houston 2018.
 > Key words : Hyperspectral Image (HSI), Multi-Scale Shape, Multi-Layer Perceptron, Compression Model.
 ### 2.Presentation
-#### 2.1. background
+#### 2.1. Slide 
 <img width="658" alt="image" src="https://user-images.githubusercontent.com/59194373/168040822-c6ab8c65-4154-48e7-b403-b7d766caea5b.png">
 <img width="671" alt="image" src="https://user-images.githubusercontent.com/59194373/168040715-f9926869-9be5-4729-bc41-3dc92ee7fe92.png">
 <img width="699" alt="image" src="https://user-images.githubusercontent.com/59194373/168040897-fc25e260-9487-41e0-a51c-31bf3a7cb6c7.png">
 <img width="674" alt="image" src="https://user-images.githubusercontent.com/59194373/168040942-c00ee604-9e54-4cc5-bb67-464408038a3a.png">
 <img width="749" alt="image" src="https://user-images.githubusercontent.com/59194373/168040972-23d14218-aaaf-4b49-b4d4-0303037407a0.png">
 <img width="788" alt="image" src="https://user-images.githubusercontent.com/59194373/168041011-1c5f0348-ba92-49d5-b505-6de04b1b9a10.png">
-#### 2.2. challenge
 <img width="615" alt="image" src="https://user-images.githubusercontent.com/59194373/168041040-9f7e8619-06c1-4a1c-82c1-0609c069c3da.png">
 <img width="624" alt="image" src="https://user-images.githubusercontent.com/59194373/168041059-5f4057f1-307e-4a6f-98fe-a7af9b6b4247.png">
 <img width="679" alt="image" src="https://user-images.githubusercontent.com/59194373/168041089-fac63e59-b704-42c7-be00-99b9811d6812.png">
