@@ -10,6 +10,7 @@ Hyperspectral images have significant applications in various domains, since the
 <img width="674" alt="image" src="https://user-images.githubusercontent.com/59194373/168040942-c00ee604-9e54-4cc5-bb67-464408038a3a.png">
 <img width="749" alt="image" src="https://user-images.githubusercontent.com/59194373/168040972-23d14218-aaaf-4b49-b4d4-0303037407a0.png">
 <img width="788" alt="image" src="https://user-images.githubusercontent.com/59194373/168041011-1c5f0348-ba92-49d5-b505-6de04b1b9a10.png">
+#### 2.2. challenge
 <img width="615" alt="image" src="https://user-images.githubusercontent.com/59194373/168041040-9f7e8619-06c1-4a1c-82c1-0609c069c3da.png">
 <img width="624" alt="image" src="https://user-images.githubusercontent.com/59194373/168041059-5f4057f1-307e-4a6f-98fe-a7af9b6b4247.png">
 <img width="679" alt="image" src="https://user-images.githubusercontent.com/59194373/168041089-fac63e59-b704-42c7-be00-99b9811d6812.png">
