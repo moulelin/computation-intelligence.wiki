@@ -3,4 +3,4 @@
 + Representation learning for classification
 + Graph learning for classification
 
-You can change your wiki name if you choose you topic
+You can change your wiki name if you choose your topic
