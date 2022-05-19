@@ -17,8 +17,8 @@ All the values of R,G and B are assumed to be in the range [0,1]. The <u>reflect
 
 <center class="third">
 <img src="https://github.com/moulelin/computation-intelligence/blob/master/pics/image-20220518223413909.png" alt="image-20220518223413909" style="zoom:10%;width=50%" />
-<img src="../pics/image-20220518223606399.png" alt="image-20220518223606399" style="zoom:10%;width=50%" />
-<img src="../pics/image-20220518223819253.png" alt="image-20220518223819253" style="zoom:20%;width=50%" />
+<img src="https://github.com/moulelin/computation-intelligence/blob/master/pics/image-20220518223606399.png" alt="image-20220518223606399" style="zoom:10%;width=50%" />
+<img src="https://github.com/moulelin/computation-intelligence/blob/master/pics/image-20220518223819253.png" alt="image-20220518223819253" style="zoom:20%;width=50%" />
 </center>
 
 
