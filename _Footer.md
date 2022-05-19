@@ -166,7 +166,7 @@ This framework represents a distinguishing contextually modified deep belief net
 
 1. Overall accuracy (OA): OA is the percentage of pixels correctly classified.
 2. Average accuracy (AA): AA is the mean of all the class-specific accuracies over the total number for classes for the specific image.
-3. Kappa Coefficient ($k$): Kappa ($k$) is a degree of agreement between predicted class accuracy and reality. Generally, it is considered more robust than OA and AA.
+3. Kappa Coefficient (k): Kappa (k) is a degree of agreement between predicted class accuracy and reality. Generally, it is considered more robust than OA and AA.
 
 
 
