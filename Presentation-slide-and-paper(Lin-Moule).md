@@ -7,9 +7,8 @@ Hyperspectral images have significant applications in various domains, since the
 **My work**: Deep Learning for Hyperspectral Image Analysis and classification. 
 Basically, the paper is about the field of hyper spectral image processing, this is why I choose this name for my work. Specifically,this file is not an explanation or illustration of the paper. It is more like a exploration about hyper spectral image classification using deep learning techniques. This is version one, and if this can make the retake status pass, there would not be a version two. If not, please provide some feedback and I will make changes and modifications carefully based on the feedback. Last but not least, I am so grateful that I was offered this retake chance and also with a kind deadline. This work is based on the book《Deep Learning for Hyperspectral Image Analysis and classification》
 
-**Email**: v6fisc@inf.elte.hu
 
-### Introduction to Hyperspectral Images
+#### Introduction to Hyperspectral Images
 
 Now imagine a normal <u>three-channel RGB</u> picture, it is a combination of <u>Red Green Blue</u>. Black is at the origin and white is at the corner furthest from the origin.The different colors in this model are points on or inside the cube,and are defined by vectors extending from the origin.
 
