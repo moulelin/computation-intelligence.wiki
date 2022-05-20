@@ -312,7 +312,7 @@ These problems are modeled as binary classification tasks, although may require 
 
 **Evaluate** – This basically means the evaluation of the model i.e classification report, accuracy score, etc.
 
-# Top 6 Machine Learning Algorithms for Classification
+#### Top 6 Machine Learning Algorithms for Classification
 #### 1. Logistic Regression
 
 _Logistic regressio_n is a calculation used to predict a binary outcome: either something happens, or does not. This can be exhibited as Yes/No, Pass/Fail, Alive/Dead, etc. 
