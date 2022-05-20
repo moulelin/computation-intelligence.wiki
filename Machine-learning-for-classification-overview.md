@@ -1,14 +1,14 @@
 # Introduction
-Name: Farid Ibrahimli
+**Name**: Farid Ibrahimli
 
-This is my task for the retake of the assignment for _Computational Intelligence_ class. I created this tutorial for beginners to understand the basics of Classification tasks in Machine Learning.
+**Purpose**: This is my task for the retake of the assignment for _Computational Intelligence_ class. I created this tutorial for beginners to understand the basics of Classification tasks in Machine Learning.
 
 # What is Machine Learning?
-Machine learning is a field of study and is concerned with algorithms that learn from examples.
+_Machine learning_ is a field of study and is concerned with algorithms that learn from examples.
 A common job of machine learning algorithms is to recognize objects and being able to separate them into categories. This process is called classification, and it helps us segregate vast quantities of data into discrete values, i.e. :distinct, like 0/1, True/False, or a pre-defined output label class.
 
 # What is Supervised Learning?
-Before we dive into Classification, let’s take a look at what Supervised Learning is. Suppose you are trying to learn a new concept in maths and after solving a problem, you may refer to the solutions to see if you were right or not. Once you are confident in your ability to solve a particular type of problem, you will stop referring to the answers and solve the questions put before you by yourself.
+Before we dive into _Classification_, let’s take a look at what _Supervised Learning_ is. Suppose you are trying to learn a new concept in maths and after solving a problem, you may refer to the solutions to see if you were right or not. Once you are confident in your ability to solve a particular type of problem, you will stop referring to the answers and solve the questions put before you by yourself.
 
 This is also how Supervised Learning works with machine learning models. In Supervised Learning, the model learns by example. Along with our input variable, we also give our model the corresponding correct labels. While training, the model gets to look at which label corresponds to our data and hence can find patterns between our data and those labels.
 
@@ -19,7 +19,6 @@ Some examples of Supervised Learning include:
 * Object Recognition by showing a machine what an object looks like and having it pick that object from among other objects.
 
 We can further divide Supervised Learning into the following:
-
 
 ![SL subdivision](https://www.simplilearn.com/ice9/free_resources_article_thumb/supervised.JPG)
 
@@ -41,7 +40,7 @@ Binary classification refers to those classification tasks that have two class l
 
 ![](https://machinelearningmastery.com/wp-content/uploads/2020/01/Scatter-Plot-of-Binary-Classification-Dataset.png)
 
-Examples include:
+For example:
 
 * Email spam detection (spam or not).
 * Churn prediction (churn or not).
@@ -71,7 +70,7 @@ Some algorithms are specifically designed for binary classification and do not n
 Multi-class classification refers to those classification tasks that have more than two class labels.
 ![](https://miro.medium.com/max/1506/1*JAXmOAImcf683aXaBDPPVg.jpeg)
 
-Examples include:
+For example:
 
 * Face classification.
 * Plant species classification.
@@ -100,6 +99,7 @@ Algorithms that are designed for binary classification can be adapted for use fo
 
 ## Multi-Label Classification
 Multi-label classification refers to those classification tasks that have two or more class labels, where one or more class labels may be predicted for each example.
+
 ![](https://miro.medium.com/max/1400/1*KwoCU9zbIAu530NAZQQQaw.jpeg)
 
 Consider the example of photo classification, where a given photo may have multiple objects in the scene and a model may predict the presence of multiple known objects in the photo, such as “bicycle,” “apple,” “person,” etc.
@@ -121,7 +121,7 @@ Imbalanced classification refers to classification tasks where the number of exa
 
 Typically, imbalanced classification tasks are binary classification tasks where the majority of examples in the training dataset belong to the normal class and a minority of examples belong to the abnormal class.
 
-Examples include:
+For example:
 
 * Fraud detection.
 * Outlier detection.
@@ -153,11 +153,11 @@ These problems are modeled as binary classification tasks, although may require 
 # Top 6 Machine Learning Algorithms for Classification
 ### 1. Logistic Regression
 
-Logistic regression is a calculation used to predict a binary outcome: either something happens, or does not. This can be exhibited as Yes/No, Pass/Fail, Alive/Dead, etc. 
+_Logistic regressio_n is a calculation used to predict a binary outcome: either something happens, or does not. This can be exhibited as Yes/No, Pass/Fail, Alive/Dead, etc. 
 
 Independent variables are analyzed to determine the binary outcome with the results falling into one of two categories. The independent variables can be categorical or numeric, but the dependent variable is always categorical. Written like this:
 
-P(Y=1|X) or P(Y=0|X)
+`P(Y=1|X) or P(Y=0|X)`
 
 It calculates the probability of dependent variable Y, given independent variable X. 
 
@@ -167,7 +167,7 @@ This can be used to calculate the probability of a word having a positive or neg
 
 
 ### 2. Naive Bayes
-Naive Bayes calculates the possibility of whether a data point belongs within a certain category or does not. In text analysis, it can be used to categorize words or phrases as belonging to a preset “tag” (classification) or not. For example:
+_Naive Bayes_ calculates the possibility of whether a data point belongs within a certain category or does not. In text analysis, it can be used to categorize words or phrases as belonging to a preset “tag” (classification) or not. For example:
 
 ![](https://monkeylearn.com/static/2272681807936c3b76f89e3c257e4fd9/68911/table.webp)
 
@@ -178,14 +178,14 @@ To decide whether or not a phrase should be tagged as “sports,” you need to 
 Or… the probability of A, if B is true, is equal to the probability of B, if A is true, times the probability of A being true, divided by the probability of B being true.
 
 ### 3. K-nearest Neighbors
-K-nearest neighbors (k-NN) is a pattern recognition algorithm that uses training datasets to find the k closest relatives in future examples. 
+_K-nearest neighbors (k-NN)_ is a pattern recognition algorithm that uses training datasets to find the k closest relatives in future examples. 
 
 ![](https://miro.medium.com/max/585/1*-IOhINAS4oEFJnutXGHJDA.png)
 
 When k-NN is used in classification, you calculate to place data within the category of its nearest neighbor. If k = 1, then it would be placed in the class nearest 1. K is classified by a plurality poll of its neighbors.
 
 ### 4. Decision Tree
-A decision tree is a supervised learning algorithm that is perfect for classification problems, as it’s able to order classes on a precise level. It works like a flow chart, separating data points into two similar categories at a time from the “tree trunk” to “branches,” to “leaves,” where the categories become more finitely similar. This creates categories within categories, allowing for organic classification with limited human supervision.
+_A decision tree_ is a supervised learning algorithm that is perfect for classification problems, as it’s able to order classes on a precise level. It works like a flow chart, separating data points into two similar categories at a time from the “tree trunk” to “branches,” to “leaves,” where the categories become more finitely similar. This creates categories within categories, allowing for organic classification with limited human supervision.
 
 To continue with the sports example, this is how the decision tree works:
 
@@ -193,7 +193,7 @@ To continue with the sports example, this is how the decision tree works:
 
 
 ### 5. Random Forest
-The random forest algorithm is an expansion of decision tree, in that you first construct a multitude of decision trees with training data, then fit your new data within one of the trees as a “random forest.”
+_The random forest_ algorithm is an expansion of decision tree, in that you first construct a multitude of decision trees with training data, then fit your new data within one of the trees as a “random forest.”
 
 ![](https://miro.medium.com/max/665/1*fsy57DtqUR_UDOTQKtghkw.png)
 
@@ -201,9 +201,22 @@ It, essentially, averages your data to connect it to the nearest tree on the dat
 `
 
 ### 6. Support Vector Machines
-A support vector machine (SVM) uses algorithms to train and classify data within degrees of polarity, taking it to a degree beyond X/Y prediction. 
+_A support vector machine (SVM)_ uses algorithms to train and classify data within degrees of polarity, taking it to a degree beyond X/Y prediction. 
 
 For a simple visual explanation, we’ll use two tags: red and blue, with two data features: X and Y, then train our classifier to output an X/Y coordinate as either red or blue.
 
 ![](https://monkeylearn.com/static/93a102a9b7b96d9047212e15b627724b/d8712/svm-example-1.webp)
+
+
+
+**Sources that I used while making this tutorial**:
+1. https://www.edureka.co/blog/classification-in-machine-learning/#:~:text=MNIST%20Digit%20Classification-,What%20is%20Classification%20In%20Machine%20Learning,as%20target%2C%20label%20or%20categories.
+2. https://www.simplilearn.com/tutorials/machine-learning-tutorial/classification-in-machine-learning
+3. https://machinelearningmastery.com/types-of-classification-in-machine-learning/
+4. https://monkeylearn.com/blog/classification-algorithms/
+5. https://towardsdatascience.com/top-machine-learning-algorithms-for-classification-2197870ff501
+6. https://machinelearningmastery.com/imbalanced-classification-is-hard/
+7. https://medium.com/@saugata.paul1010/a-detailed-case-study-on-multi-label-classification-with-machine-learning-algorithms-and-72031742c9aa
+8. https://www.sunhotsell.com/?category_id=4126026
+
 
