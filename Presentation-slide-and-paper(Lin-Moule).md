@@ -169,7 +169,7 @@ This framework represents a distinguishing contextually modified deep belief net
 
 
 
-### 2.Presentation
+## 3.Presentation
 <img width="658" alt="image" src="https://user-images.githubusercontent.com/59194373/168040822-c6ab8c65-4154-48e7-b403-b7d766caea5b.png">
 <img width="671" alt="image" src="https://user-images.githubusercontent.com/59194373/168040715-f9926869-9be5-4729-bc41-3dc92ee7fe92.png">
 <img width="699" alt="image" src="https://user-images.githubusercontent.com/59194373/168040897-fc25e260-9487-41e0-a51c-31bf3a7cb6c7.png">
